@@ -1,0 +1,28 @@
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-10);
+}
+
+.loader-ring {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--color-blush);
+  border-top-color: var(--color-primary);
+  border-radius: var(--radius-pill);
+  animation: giftory-spin 0.8s linear infinite;
+}
+
+.loader-label {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+@keyframes giftory-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,95 @@
+.order-timeline {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-2);
+  padding: var(--space-5) var(--space-4);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+}
+
+.timeline-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-2);
+}
+
+.timeline-step::before {
+  content: '';
+  position: absolute;
+  top: 17px;
+  left: -50%;
+  right: 50%;
+  height: 2px;
+  background-color: var(--color-border-strong);
+  z-index: 0;
+}
+
+.timeline-step:first-child::before {
+  display: none;
+}
+
+.timeline-step.completed::before,
+.timeline-step.current::before {
+  background-color: var(--color-primary);
+}
+
+.timeline-node {
+  position: relative;
+  z-index: 1;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--color-border-strong);
+  background-color: var(--color-surface-ivory);
+  color: var(--color-text-light);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.timeline-step.completed .timeline-node {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+.timeline-step.current .timeline-node {
+  background-color: var(--color-primary);
+  border-color: var(--color-gold);
+  color: var(--color-background);
+  box-shadow: 0 0 0 4px var(--color-primary-tint);
+}
+
+.timeline-step-label {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--color-text-light);
+  line-height: 1.25;
+}
+
+.timeline-step.completed .timeline-step-label,
+.timeline-step.current .timeline-step-label {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .order-timeline {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .timeline-step {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .timeline-step::before {
+    display: none;
+  }
+}

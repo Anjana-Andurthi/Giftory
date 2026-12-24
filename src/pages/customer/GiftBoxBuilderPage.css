@@ -1,0 +1,680 @@
+
+/* =========================================
+   GIFTORY - LUXURY GIFT STUDIO
+========================================= */
+
+.gift-studio-page {
+  background: #faf7f2;
+  color: #40232c;
+  min-height: 100vh;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.gift-studio-hero {
+  position: relative;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      115deg,
+      rgba(250, 244, 236, 0.72) 0%,
+      rgba(246, 235, 224, 0.62) 55%,
+      rgba(235, 217, 204, 0.52) 100%
+    ),
+    url("/images/giftory-catalogue-background-2.png")
+      center / cover no-repeat;
+
+  border-bottom: 1px solid #eadbd0;
+  padding: 68px 0 78px;
+}
+
+.gift-studio-hero-content {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 40px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.gift-studio-eyebrow {
+  display: inline-block;
+  color: #a77b4e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.gift-studio-hero-text h1 {
+  color: #542431;
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 500;
+  line-height: 1.12;
+  margin: 0 0 20px;
+  max-width: 620px;
+}
+
+.gift-studio-hero-text h1 span {
+  display: block;
+  color: #b08356;
+  font-style: italic;
+}
+
+.gift-studio-hero-text p {
+  color: #78645f;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 510px;
+  margin-bottom: 26px;
+}
+
+.gift-studio-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
+.gift-studio-highlights span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 252, 247, 0.85);
+  border: 1px solid rgba(176, 131, 86, 0.3);
+  color: #6b3341;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.gift-studio-start-button {
+  margin-top: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.8rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #713f4a, #562834);
+  color: #faf6f0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  box-shadow: 0 10px 24px rgba(84, 36, 49, 0.18);
+  cursor: pointer;
+}
+
+.gift-studio-decoration {
+  position: absolute;
+  color: #b69a70;
+  font-size: 20px;
+  animation: studioSparkleFloat 3.6s ease-in-out infinite;
+}
+
+.decoration-one {
+  top: 28px;
+  left: 22%;
+}
+
+.decoration-two {
+  bottom: 44px;
+  right: 18%;
+  animation-delay: 1.4s;
+}
+
+@keyframes studioSparkleFloat {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translateY(-8px) scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   FLOATING FEATURES RIBBON
+========================================= */
+
+.gift-studio-features {
+  position: relative;
+  z-index: 5;
+  margin-top: -36px;
+}
+
+.gift-studio-features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.gift-studio-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 253, 249, 0.96);
+  backdrop-filter: blur(8px);
+  border: 1px solid #e6d8ca;
+  box-shadow: 0 10px 26px rgba(51, 39, 42, 0.07);
+}
+
+.gift-studio-feature-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(113, 63, 74, 0.09);
+  color: #713f4a;
+  flex-shrink: 0;
+}
+
+.gift-studio-feature strong {
+  display: block;
+  font-size: 13px;
+  color: #3f2129;
+}
+
+.gift-studio-feature span {
+  display: block;
+  font-size: 11px;
+  color: #7d6a64;
+}
+
+/* =========================================
+   DECORATIVE GIFT BOX
+========================================= */
+
+.gift-studio-hero-art {
+  min-height: 310px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gift-studio-art-circle {
+  position: absolute;
+  width: 285px;
+  height: 285px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(173, 133, 94, 0.2);
+}
+
+.gift-studio-gift {
+  position: relative;
+  z-index: 1;
+  width: 210px;
+  height: 190px;
+  margin-top: 35px;
+  filter: drop-shadow(0 18px 18px rgba(65, 29, 39, 0.18));
+  animation: giftFloat 4s ease-in-out infinite;
+}
+
+.gift-studio-gift-body {
+  position: absolute;
+  bottom: 0;
+  width: 210px;
+  height: 135px;
+  background: linear-gradient(135deg, #783448, #4e1d2b);
+  border-radius: 5px 5px 12px 12px;
+  overflow: hidden;
+}
+
+.gift-studio-gift-body::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.13),
+    transparent 65%
+  );
+}
+
+.gift-studio-gift-ribbon {
+  position: absolute;
+  left: 88px;
+  top: 0;
+  width: 34px;
+  height: 100%;
+  background: linear-gradient(90deg, #c99b5e, #f0d49d, #bb8b4e);
+}
+
+.gift-studio-gift-lid {
+  position: absolute;
+  top: 34px;
+  left: -9px;
+  width: 228px;
+  height: 35px;
+  z-index: 2;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #a85d70, #64283a);
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.13);
+}
+
+.gift-studio-gift-lid::after {
+  content: "";
+  position: absolute;
+  left: 97px;
+  top: 0;
+  width: 34px;
+  height: 100%;
+  background: linear-gradient(90deg, #c99b5e, #f0d49d, #bb8b4e);
+}
+
+.gift-studio-gift-bow {
+  position: absolute;
+  width: 52px;
+  height: 29px;
+  top: -24px;
+  left: 83px;
+  z-index: 3;
+  border: 9px solid #c79b5f;
+  border-radius: 50% 50% 8px 50%;
+  transform: rotate(-25deg);
+}
+
+.gift-studio-art-caption {
+  position: absolute;
+  bottom: 0;
+  color: #9b7657;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+@keyframes giftFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* =========================================
+   WORKSPACE SECTION
+========================================= */
+
+.gift-studio-workspace {
+  padding: 55px 0 80px;
+
+  background:
+    linear-gradient(
+      rgba(250, 247, 242, 0.68),
+      rgba(250, 247, 242, 0.74)
+    ),
+    url("/images/giftory-luxury-bg.png") center / cover no-repeat fixed;
+}
+
+.gift-studio-step-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #eadfd4;
+}
+
+.gift-studio-step-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #b08356;
+}
+
+.gift-studio-step-title {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  color: #542431;
+  margin-top: 2px;
+}
+
+.gift-studio-capacity-box {
+  min-width: 210px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #faf5ee;
+  border: 1px solid #e6d8ca;
+}
+
+.gift-studio-capacity-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #6b5b5e;
+  margin-bottom: 6px;
+}
+
+.gift-studio-capacity-meta strong {
+  color: #713f4a;
+}
+
+.gift-studio-capacity-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #e8ddd1;
+  overflow: hidden;
+}
+
+.gift-studio-capacity-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #b69a70, #713f4a);
+}
+
+.gift-studio-auto-message {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(113, 63, 74, 0.1);
+  color: #713f4a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.gift-studio-heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.gift-studio-heading > span {
+  color: #b18a60;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.gift-studio-heading h2 {
+  color: #542431;
+  font-family: Georgia, serif;
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.gift-studio-heading p {
+  color: #8b7770;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* =========================================
+   STEPPER
+========================================= */
+
+.gift-studio-stepper {
+  background: #fffdf9;
+  border: 1px solid #eadfd4;
+  border-radius: 15px;
+  padding: 18px 22px;
+  margin-bottom: 28px;
+  box-shadow: 0 6px 24px rgba(78, 36, 43, 0.045);
+}
+
+/* =========================================
+   MAIN BUILDER LAYOUT
+========================================= */
+
+.builder-layout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.8fr);
+  gap: 26px;
+  align-items: start;
+}
+
+.gift-studio-main {
+  min-width: 0;
+  background: #fffdf9;
+  border: 1px solid #eadfd4;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 8px 30px rgba(78, 36, 43, 0.045);
+}
+
+.gift-studio-step-content {
+  min-width: 0;
+}
+
+.gift-studio-sidebar {
+  min-width: 0;
+  position: sticky;
+  top: 95px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1024px) {
+  .builder-layout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gift-studio-sidebar {
+    position: static;
+  }
+
+  .gift-studio-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .gift-studio-hero {
+    padding: 45px 0 35px;
+  }
+
+  .gift-studio-hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .gift-studio-hero-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .gift-studio-highlights {
+    justify-content: center;
+  }
+
+  .gift-studio-hero-art {
+    min-height: 260px;
+  }
+
+  .gift-studio-art-circle {
+    width: 235px;
+    height: 235px;
+  }
+
+  .gift-studio-workspace {
+    padding: 38px 0 50px;
+  }
+
+  .gift-studio-stepper {
+    padding: 14px 10px;
+    overflow-x: auto;
+  }
+
+  .gift-studio-main {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gift-studio-hero-text h1 {
+    font-size: 37px;
+  }
+
+  .gift-studio-heading h2 {
+    font-size: 25px;
+  }
+
+  .gift-studio-highlights {
+    gap: 9px;
+  }
+
+  .gift-studio-main {
+    padding: 13px;
+    border-radius: 13px;
+  }
+
+  .gift-studio-features {
+    margin-top: 16px;
+  }
+
+  .gift-studio-features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   GIFTORY - PREMIUM ANIMATIONS
+========================================= */
+
+/* Hero entrance */
+.gift-studio-hero-text {
+  animation: studioFadeUp 0.9s ease both;
+}
+
+.gift-studio-hero-art {
+  animation: studioZoomIn 1s ease both;
+}
+
+/* Floating gift box */
+.gift-studio-gift {
+  animation: luxuryGiftFloat 4s ease-in-out infinite;
+}
+
+@keyframes luxuryGiftFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(2deg);
+  }
+}
+
+/* Hero background glow */
+.gift-studio-art-circle {
+  animation: studioGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes studioGlow {
+  from {
+    transform: scale(0.94);
+    opacity: 0.65;
+  }
+  to {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+/* Step workspace entrance */
+.gift-studio-main {
+  animation: studioFadeUp 0.7s ease both;
+}
+
+.gift-studio-sidebar {
+  animation: studioFadeRight 0.8s ease both;
+}
+
+@keyframes studioFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes studioZoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes studioFadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Stepper hover */
+.gift-studio-stepper button {
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.gift-studio-stepper button:hover {
+  transform: translateY(-3px);
+}
+
+/* Main card hover */
+.gift-studio-main {
+  transition:
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.gift-studio-main:hover {
+  border-color: #d8b98f;
+  box-shadow: 0 14px 35px rgba(84, 36, 49, 0.09);
+}
+
+/* Highlighted interactive cards */
+.gift-studio-main button {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.gift-studio-main button:hover {
+  transform: translateY(-2px);
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .gift-studio-page *,
+  .gift-studio-page *::before,
+  .gift-studio-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

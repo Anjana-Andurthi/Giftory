@@ -1,0 +1,446 @@
+/* ==========================================================================
+   GIFTORY Global Stylesheet
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at 0% 0%, rgba(226, 174, 166, 0.24), transparent 36%),
+    radial-gradient(circle at 100% 30%, rgba(206, 166, 108, 0.16), transparent 34%),
+    radial-gradient(circle at 20% 85%, rgba(164, 108, 134, 0.10), transparent 36%),
+    var(--color-background);
+  min-height: 100vh;
+}
+
+@keyframes giftoryFadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Editorial Typography Hierarchy */
+h1,
+.font-heading {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+}
+
+h2,
+h3,
+.font-subheading {
+  font-family: var(--font-subheading);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--color-text);
+}
+
+h4,
+h5,
+h6 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-text);
+}
+
+/* Layout Utilities */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-6);
+}
+
+.section {
+  padding-block: var(--space-16);
+}
+
+.section-beige {
+  background-color: var(--color-beige);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-gold {
+  color: var(--color-gold);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 2000;
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  padding: 0.65rem 1rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  border-radius: 0 0 var(--radius-md) 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* Shared Occasion & Generation Background-Image Cards */
+.occasions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-5);
+}
+
+.generations-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-4);
+}
+
+.occasion-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  background-color: #2A1D21;
+  border: 1px solid rgba(182, 154, 112, 0.35);
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--transition-base),
+    border-color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.occasion-card-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.78;
+  transition:
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity var(--transition-base);
+  z-index: 0;
+}
+
+.occasion-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(36, 22, 26, 0.56) 0%,
+    rgba(42, 26, 30, 0.76) 52%,
+    rgba(28, 17, 20, 0.92) 100%
+  );
+  z-index: 1;
+}
+
+.occasion-card-body {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  gap: var(--space-3);
+}
+
+.occasion-card:hover {
+  transform: translateY(-6px);
+  border-color: #e2be84;
+  box-shadow: 0 18px 40px rgba(88, 36, 52, 0.22);
+}
+
+.occasion-card:hover .occasion-card-bg {
+  transform: scale(1.07);
+  opacity: 0.92;
+}
+
+.occasion-icon-wrap {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(250, 246, 240, 0.94);
+  border: 1px solid rgba(182, 154, 112, 0.6);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.occasion-card .badge {
+  background-color: rgba(250, 246, 240, 0.94);
+  color: var(--color-primary);
+  border-color: rgba(182, 154, 112, 0.55);
+}
+
+.occasion-name {
+  font-family: var(--font-subheading);
+  font-size: var(--text-lg);
+  color: var(--color-background);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+}
+
+.occasion-desc {
+  font-size: var(--text-xs);
+  color: rgba(250, 246, 240, 0.88);
+  line-height: 1.55;
+}
+
+.occasion-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: #E7D2B0;
+  padding-top: var(--space-2);
+  border-top: 1px solid rgba(250, 246, 240, 0.22);
+}
+
+@media (max-width: 959px) {
+  .occasions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .generations-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .section {
+    padding-block: var(--space-10);
+  }
+}
+
+@media (max-width: 600px) {
+  .occasions-grid,
+  .generations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Shared Order / Box Pricing & Coupon Styles (Builder, Cart, Checkout) */
+.price-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: var(--text-sm);
+}
+
+.price-line-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.price-subtotal-row {
+  padding-top: var(--space-2);
+  border-top: 1px dashed var(--color-border-strong);
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.price-discount-row {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.price-total-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border-strong);
+}
+
+.price-total-label {
+  font-family: var(--font-subheading);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.price-total-value {
+  font-family: var(--font-subheading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.coupon-box {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.coupon-form {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.coupon-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-background);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.coupon-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.coupon-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.coupon-sample-btn {
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-pill);
+  border: 1px dashed var(--color-gold);
+  background-color: var(--color-gold-tint);
+  color: #7D6238;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.coupon-sample-btn:hover {
+  background-color: rgba(182, 154, 112, 0.25);
+}
+
+.coupon-sample-btn.active {
+  background-color: var(--color-primary);
+  border-style: solid;
+  border-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+.coupon-feedback {
+  font-size: var(--text-xs);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.coupon-feedback-valid {
+  color: var(--color-success);
+}
+
+.coupon-feedback-invalid {
+  color: var(--color-danger);
+}

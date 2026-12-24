@@ -1,0 +1,1519 @@
+
+/* =========================================
+   GIFTORY - OCCASIONS PAGE
+   Luxury Burgundy / Champagne Gold / Ivory
+========================================= */
+
+.occasions-page {
+  background: #fbf8f3;
+  color: #33272a;
+  overflow: hidden;
+}
+
+.occasions-page .section {
+  padding-block: clamp(3rem, 5vw, 5rem);
+}
+
+.occasions-page .section-beige {
+  background: #f4eee6;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.occasions-header {
+  position: relative;
+  padding: clamp(3rem, 5vw, 4.5rem) 0 2rem;
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(198, 164, 116, 0.15),
+      transparent 36%
+    ),
+    linear-gradient(135deg, #fbf8f3, #f2e9df);
+  border-bottom: 1px solid rgba(113, 63, 74, 0.13);
+}
+
+.occasion-heading-intro {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.occasion-heading-intro .section-header,
+.occasion-section-heading .section-header,
+.occasion-products-heading .section-header {
+  margin-bottom: 0;
+}
+
+.occasion-overline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+  color: #a57d45;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+}
+
+.occasion-pills-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 2rem;
+}
+
+.occasion-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.72rem 1.25rem;
+  border: 1px solid #ddcfc1;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #715d5c;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.occasion-pill-btn:hover {
+  border-color: #713f4a;
+  color: #713f4a;
+  transform: translateY(-2px);
+}
+
+.occasion-pill-btn.active {
+  border-color: #713f4a;
+  background: #713f4a;
+  color: #fffaf4;
+  box-shadow: 0 5px 15px rgba(113, 63, 74, 0.17);
+}
+
+/* =========================================
+   SHARED BANNER
+========================================= */
+
+.occasion-hero-section {
+  background: #fbf8f3;
+}
+
+.occasion-banner-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: clamp(2rem, 4vw, 4rem);
+  min-height: 440px;
+  padding: clamp(2rem, 5vw, 4rem);
+  overflow: hidden;
+  border: 1px solid rgba(171, 135, 87, 0.28);
+  border-radius: 25px;
+  background:
+    linear-gradient(125deg, #fffdf9 0%, #f4e9df 100%);
+  box-shadow: 0 15px 45px rgba(74, 46, 44, 0.08);
+}
+
+.occasion-banner-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.075;
+  pointer-events: none;
+}
+
+.occasion-banner-content,
+.occasion-banner-media {
+  position: relative;
+  z-index: 1;
+}
+
+.occasion-banner-content {
+  max-width: 570px;
+}
+
+.occasion-banner-tagline {
+  margin-top: 1.4rem;
+  margin-bottom: 0.65rem;
+  color: #a57d45;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.occasion-banner-title {
+  margin: 0 0 1rem;
+  color: #542d38;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.occasion-banner-text {
+  max-width: 520px;
+  margin-bottom: 1.5rem;
+  color: #766967;
+  font-size: 0.96rem;
+  line-height: 1.85;
+}
+
+.occasion-tip-box {
+  margin-bottom: 1.7rem;
+  padding: 1rem 1.2rem;
+  border-left: 3px solid #b9955e;
+  border-radius: 0 10px 10px 0;
+  background: rgba(255, 255, 255, 0.72);
+  color: #6f5b57;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+.occasion-tip-box strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: #713f4a;
+}
+
+.occasion-tip-box p {
+  margin: 0;
+}
+
+.occasion-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.occasion-banner-actions a {
+  text-decoration: none;
+}
+
+.occasion-banner-media {
+  position: relative;
+  min-height: 320px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 6px solid rgba(255, 255, 255, 0.75);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(63, 39, 38, 0.15);
+}
+
+.occasion-banner-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.occasion-banner-card:hover .occasion-banner-media img {
+  transform: scale(1.035);
+}
+
+.occasion-image-caption {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 9px;
+  background: rgba(55, 34, 37, 0.72);
+  color: #fffaf4;
+  font-size: 0.73rem;
+  backdrop-filter: blur(8px);
+}
+
+/* Occasion-specific subtle colour identities */
+
+.occasion-theme-birthday {
+  background: linear-gradient(135deg, #fffaf7, #f3e2dd);
+  border-color: #e8c8c2;
+}
+
+.occasion-theme-anniversary {
+  background: linear-gradient(135deg, #fffaf7, #eee0dc);
+  border-color: rgba(113, 63, 74, 0.35);
+}
+
+.occasion-theme-wedding {
+  background: linear-gradient(135deg, #fffdf7, #f0e8d9);
+  border-color: #c9ad78;
+}
+
+.occasion-theme-graduation {
+  background: linear-gradient(135deg, #fffaf4, #eae0d6);
+  border-color: #d8c9b8;
+}
+
+.occasion-theme-mothers {
+  background: linear-gradient(135deg, #fffaf7, #f1e3df);
+  border-color: #e6c5c0;
+}
+
+.occasion-theme-valentines {
+  background: linear-gradient(135deg, #fff8f7, #eddae0);
+  border-color: #d8b1bd;
+}
+
+.occasion-theme-fathers {
+  background: linear-gradient(135deg, #f9f5ef, #e5ddd3);
+  border-color: #c7b9aa;
+}
+
+.occasion-theme-housewarming {
+  background: linear-gradient(135deg, #fbfaf4, #e7ece4);
+  border-color: #bdcbb8;
+}
+
+/* =========================================
+   OVERVIEW HERO
+========================================= */
+
+.occasion-overview-hero {
+  padding: 2.5rem 0 1rem;
+  background: #fbf8f3;
+}
+
+.occasion-overview-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.8fr;
+  align-items: center;
+  gap: 3rem;
+  min-height: 510px;
+  padding: clamp(2rem, 5vw, 4.5rem);
+  overflow: hidden;
+  border-radius: 26px;
+  background: #542d38;
+  box-shadow: 0 18px 45px rgba(59, 35, 39, 0.16);
+}
+
+.occasion-overview-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.18;
+}
+
+.occasion-overview-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    rgba(55, 27, 35, 0.97) 0%,
+    rgba(76, 39, 48, 0.92) 50%,
+    rgba(76, 39, 48, 0.35) 100%
+  );
+}
+
+.occasion-overview-content,
+.occasion-overview-image {
+  position: relative;
+  z-index: 1;
+}
+
+.occasion-overview-content {
+  max-width: 620px;
+  color: #fffaf4;
+}
+
+.occasion-overview-content .occasion-overline {
+  color: #e3c18a;
+}
+
+.occasion-overview-content h2 {
+  max-width: 600px;
+  margin: 1.3rem 0 1rem;
+  color: #fffaf4;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(2.4rem, 4.5vw, 4rem);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.occasion-overview-content > p {
+  max-width: 540px;
+  margin-bottom: 1.8rem;
+  color: rgba(255, 250, 244, 0.8);
+  font-size: 0.96rem;
+  line-height: 1.9;
+}
+
+.occasion-overview-content .occasion-banner-actions {
+  margin-top: 1.5rem;
+}
+
+.occasion-hero-note {
+  margin-top: 2rem;
+  color: #e3c18a;
+  font-size: 0.75rem;
+  font-style: italic;
+  letter-spacing: 0.04em;
+}
+
+.occasion-overview-image {
+  position: relative;
+  min-height: 350px;
+  aspect-ratio: 4 / 4.2;
+  overflow: hidden;
+  border: 7px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.occasion-overview-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  object-fit: cover;
+}
+
+/* =========================================
+   OCCASION DIRECTORY
+========================================= */
+
+.occasion-directory-section {
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(189, 156, 112, 0.1),
+      transparent 30%
+    ),
+    #f4eee6;
+}
+
+.occasion-section-heading {
+  max-width: 750px;
+  margin: 0 auto 2.8rem;
+  text-align: center;
+}
+
+.boutiques-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.boutique-card {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e5d8ca;
+  border-radius: 19px;
+  background: #fffdf9;
+  box-shadow: 0 5px 18px rgba(69, 45, 43, 0.045);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.boutique-card:hover {
+  transform: translateY(-6px);
+  border-color: #c5a477;
+  box-shadow: 0 16px 32px rgba(69, 45, 43, 0.12);
+}
+
+.boutique-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 285px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: #e9ded1;
+  cursor: pointer;
+}
+
+.boutique-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 285px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.boutique-card:hover .boutique-media img {
+  transform: scale(1.07);
+}
+
+.boutique-image-label {
+  position: absolute;
+  bottom: 13px;
+  left: 13px;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 30px;
+  background: rgba(57, 35, 39, 0.72);
+  color: white;
+  font-size: 0.61rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  backdrop-filter: blur(8px);
+}
+
+.boutique-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  min-width: 0;
+  padding: 1.5rem;
+}
+
+.boutique-body-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.boutique-sparkle {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 50%;
+  background: #f4ebdf;
+  color: #aa854e;
+}
+
+.boutique-title {
+  margin: 0.8rem 0 0.55rem;
+  color: #59313d;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(1.25rem, 1.7vw, 1.7rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.boutique-description {
+  margin: 0;
+  color: #82736f;
+  font-size: 0.78rem;
+  line-height: 1.75;
+}
+
+.boutique-preview-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.boutique-item-chip {
+  max-width: 100%;
+  padding: 0.32rem 0.65rem;
+  overflow: hidden;
+  border-radius: 30px;
+  background: #f4eee6;
+  color: #796a63;
+  font-size: 0.65rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.boutique-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.8rem 0;
+  border: 0;
+  border-top: 1px solid #eadfd3;
+  background: transparent;
+  color: #713f4a;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.boutique-explore-btn:hover {
+  color: #a57d45;
+}
+
+/* =========================================
+   FILTER TOOLBAR
+========================================= */
+
+.occasion-products-section {
+  background: #f5efe7;
+}
+
+.occasion-products-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.occasion-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e2d2c0;
+  border-radius: 30px;
+  background: #fffdf9;
+  color: #713f4a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.occasion-filter-bar {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, minmax(130px, 0.8fr));
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  padding: 1rem;
+  border: 1px solid #e5d8ca;
+  border-radius: 15px;
+  background: rgba(255, 253, 249, 0.92);
+  box-shadow: 0 5px 15px rgba(69, 45, 43, 0.035);
+}
+
+.occasion-search {
+  min-width: 0;
+}
+
+.occasion-select {
+  width: 100%;
+  min-width: 0;
+  min-height: 43px;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #e2d4c6;
+  border-radius: 9px;
+  outline: none;
+  background: #fffdf9;
+  color: #5e4a49;
+  font-family: inherit;
+  font-size: 0.76rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.occasion-select:focus {
+  border-color: #9e7650;
+}
+
+.occasion-results-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.3rem;
+  color: #857670;
+  font-size: 0.77rem;
+}
+
+.occasion-results-line strong {
+  color: #713f4a;
+}
+
+.occasion-reset-btn {
+  padding: 0.3rem 0;
+  border: 0;
+  background: transparent;
+  color: #8d5c63;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.occasion-reset-btn:hover {
+  color: #b18a52;
+  text-decoration: underline;
+}
+
+/* =========================================
+   PRODUCT GRID
+========================================= */
+
+.occasion-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.occasion-collection-grid > * {
+  min-width: 0;
+}
+
+/* =========================================
+   OTHER OCCASIONS
+========================================= */
+
+.other-occasions-section {
+  background: #fbf8f3;
+}
+
+.occasions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.occasion-card {
+  position: relative;
+  display: flex;
+  min-height: 310px;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: #4b3038;
+  text-align: left;
+  cursor: pointer;
+  isolation: isolate;
+}
+
+.occasion-card-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.occasion-card:hover .occasion-card-bg {
+  transform: scale(1.08);
+}
+
+.occasion-card-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(36, 22, 26, 0.02) 0%,
+    rgba(39, 22, 28, 0.32) 38%,
+    rgba(39, 22, 28, 0.9) 100%
+  );
+}
+
+.occasion-card-body {
+  display: flex;
+  min-height: 200px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  color: #fffaf4;
+}
+
+.occasion-name {
+  margin: 0.75rem 0 0;
+  color: #fffaf4;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.occasion-desc {
+  max-width: 430px;
+  margin: 0.4rem 0 0;
+  color: rgba(255, 250, 244, 0.82);
+  font-size: 0.77rem;
+  line-height: 1.7;
+}
+
+.occasion-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  color: #e9d1a9;
+  font-size: 0.69rem;
+  letter-spacing: 0.04em;
+}
+
+.occasion-card-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  transition: gap 0.2s ease;
+}
+
+.occasion-card:hover .occasion-card-arrow {
+  gap: 0.7rem;
+}
+
+.occasion-view-all {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* =========================================
+   RECENTLY VIEWED
+========================================= */
+
+.recently-viewed-section {
+  background: #f4eee6;
+  border-top: 1px solid #e9ded2;
+}
+
+.section-top-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-top-row > div {
+  min-width: 0;
+}
+
+/* =========================================
+   BUTTON AND FOCUS STATES
+========================================= */
+
+.occasion-pill-btn:focus-visible,
+.occasion-card:focus-visible,
+.boutique-media:focus-visible,
+.boutique-explore-btn:focus-visible,
+.occasion-reset-btn:focus-visible {
+  outline: 3px solid rgba(181, 143, 87, 0.7);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .occasion-filter-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .occasion-search {
+    grid-column: span 3;
+  }
+
+  .occasion-collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .boutique-card {
+    grid-template-columns: 1fr;
+  }
+
+  .boutique-media,
+  .boutique-media img {
+    min-height: 230px;
+    max-height: 260px;
+  }
+
+  .boutique-body {
+    min-height: 245px;
+  }
+}
+
+@media (max-width: 850px) {
+  .occasion-banner-card {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .occasion-banner-content {
+    max-width: none;
+  }
+
+  .occasion-banner-media {
+    width: 100%;
+    max-height: 380px;
+  }
+
+  .occasion-overview-banner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .occasion-overview-content {
+    max-width: 650px;
+  }
+
+  .occasion-overview-image {
+    width: 100%;
+    max-height: 360px;
+    aspect-ratio: 16 / 9;
+  }
+
+  .occasion-overview-image img {
+    min-height: 300px;
+  }
+
+  .boutiques-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .occasions-page .section {
+    padding-block: 2.5rem;
+  }
+
+  .occasions-header {
+    padding-top: 2.5rem;
+  }
+
+  .occasion-pills-strip {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 0.2rem 0 0.8rem;
+    scrollbar-width: thin;
+  }
+
+  .occasion-pill-btn {
+    flex: 0 0 auto;
+    padding: 0.65rem 1rem;
+  }
+
+  .occasion-banner-card {
+    padding: 1.5rem;
+    border-radius: 17px;
+  }
+
+  .occasion-banner-title {
+    font-size: 2.2rem;
+  }
+
+  .occasion-banner-text {
+    font-size: 0.87rem;
+  }
+
+  .occasion-banner-media {
+    min-height: 230px;
+  }
+
+  .occasion-banner-media img {
+    min-height: 230px;
+  }
+
+  .occasion-banner-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .occasion-banner-actions a,
+  .occasion-banner-actions a > * {
+    width: 100%;
+  }
+
+  .occasion-overview-banner {
+    min-height: auto;
+    padding: 1.7rem;
+    border-radius: 17px;
+  }
+
+  .occasion-overview-content h2 {
+    font-size: 2.45rem;
+  }
+
+  .occasion-overview-content > p {
+    font-size: 0.87rem;
+  }
+
+  .occasion-overview-image {
+    min-height: 230px;
+  }
+
+  .occasion-overview-image img {
+    min-height: 230px;
+  }
+
+  .boutiques-grid,
+  .occasions-grid,
+  .occasion-collection-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .boutique-card {
+    grid-template-columns: 1fr;
+  }
+
+  .boutique-media,
+  .boutique-media img {
+    min-height: 230px;
+    max-height: 270px;
+  }
+
+  .boutique-body {
+    min-height: auto;
+    padding: 1.3rem;
+  }
+
+  .occasion-filter-bar {
+    grid-template-columns: 1fr;
+    padding: 0.8rem;
+  }
+
+  .occasion-search {
+    grid-column: auto;
+  }
+
+  .occasion-products-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .occasion-count {
+    align-self: flex-start;
+  }
+
+  .section-top-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .occasion-card {
+    min-height: 280px;
+  }
+
+  .occasion-name {
+    font-size: 1.6rem;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .occasion-banner-card,
+  .occasion-overview-banner {
+    padding: 1.2rem;
+  }
+
+  .occasion-banner-title,
+  .occasion-overview-content h2 {
+    font-size: 2rem;
+  }
+
+  .occasion-card-body {
+    padding: 1.2rem;
+  }
+}
+
+
+/* =========================================
+   COLOURFUL LUXURY OCCASION HEADER
+========================================= */
+
+.occasions-header {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      ellipse at 10% 15%,
+      rgba(219, 164, 158, 0.36),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 90% 10%,
+      rgba(211, 177, 119, 0.34),
+      transparent 35%
+    ),
+    linear-gradient(
+      120deg,
+      rgba(248, 232, 228, 0.92) 0%,
+      rgba(247, 238, 226, 0.90) 45%,
+      rgba(238, 225, 233, 0.90) 100%
+    );
+  border-bottom: 1px solid #dfc4b9;
+}
+
+.occasions-header-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-position: center;
+  background-size: cover;
+  opacity: 0.22;
+  filter: saturate(1.05);
+  transition: background-image 0.5s ease;
+}
+
+.occasions-header .container {
+  position: relative;
+  z-index: 1;
+}
+
+.occasion-heading-intro .occasion-overline {
+  color: #98643f;
+}
+
+.occasions-header .occasion-pill-btn {
+  background: rgba(255, 253, 249, 0.88);
+  border-color: #d9bcae;
+  color: #713f4a;
+}
+
+.occasions-header .occasion-pill-btn:hover {
+  background: #ead4cf;
+  border-color: #713f4a;
+}
+
+.occasions-header .occasion-pill-btn.active {
+  background: linear-gradient(135deg, #713f4a, #925968);
+  border-color: #713f4a;
+  color: #fffaf4;
+  box-shadow: 0 7px 18px rgba(113, 63, 74, 0.23);
+}
+
+/* =========================================
+   ASYMMETRIC EDITORIAL MOSAIC DIRECTORY
+   ========================================= */
+
+.boutiques-mosaic-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.boutique-span-12 { grid-column: span 12; }
+.boutique-span-7 { grid-column: span 7; }
+.boutique-span-6 { grid-column: span 6; }
+.boutique-span-5 { grid-column: span 5; }
+.boutique-span-4 { grid-column: span 4; }
+
+.boutique-kicker {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #a57d45;
+}
+
+/* 1 & 6: Full-Bleed Cinematic Overlay Cards (Birthday, Valentine's Day) */
+.boutique-card--cinema,
+.boutique-card--crimson {
+  position: relative;
+  display: block;
+  min-height: 410px;
+  isolation: isolate;
+  border-color: rgba(182, 154, 112, 0.48);
+}
+
+.boutique-card--cinema .boutique-media,
+.boutique-card--crimson .boutique-media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  min-height: 100%;
+  max-height: none;
+}
+
+.boutique-card--cinema .boutique-media img,
+.boutique-card--crimson .boutique-media img {
+  min-height: 100%;
+  height: 100%;
+}
+
+.boutique-card--cinema::after,
+.boutique-card--crimson::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.boutique-card--cinema::after {
+  background: linear-gradient(
+    90deg,
+    rgba(39, 20, 26, 0.92) 0%,
+    rgba(56, 28, 36, 0.78) 54%,
+    rgba(56, 28, 36, 0.34) 100%
+  );
+}
+
+.boutique-card--crimson::after {
+  background: linear-gradient(
+    180deg,
+    rgba(48, 17, 27, 0.32) 0%,
+    rgba(58, 19, 31, 0.84) 55%,
+    rgba(38, 12, 20, 0.95) 100%
+  );
+}
+
+.boutique-card--cinema .boutique-body,
+.boutique-card--crimson .boutique-body {
+  min-height: 410px;
+  padding: 2rem;
+  max-width: 560px;
+  color: #fffaf4;
+}
+
+.boutique-card--cinema .boutique-title,
+.boutique-card--crimson .boutique-title {
+  color: #fffaf4;
+  font-size: clamp(1.55rem, 2.2vw, 2.1rem);
+}
+
+.boutique-card--cinema .boutique-description,
+.boutique-card--crimson .boutique-description {
+  color: rgba(255, 250, 244, 0.86);
+}
+
+.boutique-card--cinema .boutique-kicker,
+.boutique-card--crimson .boutique-kicker {
+  color: #e6c68e;
+}
+
+.boutique-card--cinema .boutique-item-chip,
+.boutique-card--crimson .boutique-item-chip {
+  background: rgba(255, 250, 244, 0.14);
+  color: #fffaf4;
+  border: 1px solid rgba(255, 250, 244, 0.22);
+}
+
+.boutique-card--cinema .boutique-explore-btn,
+.boutique-card--crimson .boutique-explore-btn {
+  color: #f3d7a5;
+  border-top-color: rgba(255, 250, 244, 0.22);
+}
+
+.boutique-card--cinema .boutique-image-label,
+.boutique-card--crimson .boutique-image-label {
+  top: 16px;
+  right: 16px;
+  bottom: auto;
+  left: auto;
+}
+
+/* 2: Tall Velvet Portrait Card (Anniversary) */
+.boutique-card--velvet {
+  grid-template-columns: 1fr;
+  grid-template-rows: 220px 1fr;
+  background: linear-gradient(180deg, #5c2b3a 0%, #3d1b26 100%);
+  border-color: rgba(196, 160, 108, 0.45);
+  color: #fffaf4;
+}
+
+.boutique-card--velvet .boutique-media {
+  min-height: 220px;
+}
+
+.boutique-card--velvet .boutique-title { color: #fffaf4; }
+.boutique-card--velvet .boutique-kicker { color: #e6c68e; }
+.boutique-card--velvet .boutique-description { color: rgba(255, 250, 244, 0.82); }
+.boutique-card--velvet .boutique-sparkle {
+  background: rgba(255, 250, 244, 0.14);
+  color: #e6c68e;
+}
+.boutique-card--velvet .boutique-item-chip {
+  background: rgba(255, 250, 244, 0.12);
+  color: #f7ece4;
+}
+.boutique-card--velvet .boutique-explore-btn {
+  color: #f3d7a5;
+  border-top-color: rgba(255, 250, 244, 0.18);
+}
+
+/* 3: Arch-Framed Ivory Bridal Card (Wedding) */
+.boutique-card--arch {
+  grid-template-columns: 1fr;
+  padding: 1.25rem;
+  gap: 0.25rem;
+  background: linear-gradient(180deg, #fffefb 0%, #f7efe3 100%);
+  border-color: #d6be96;
+  text-align: center;
+}
+
+.boutique-card--arch .boutique-media {
+  min-height: 210px;
+  height: 210px;
+  border-radius: 140px 140px 16px 16px;
+  border: 2px solid #d6be96;
+}
+
+.boutique-card--arch .boutique-media img {
+  min-height: 210px;
+}
+
+.boutique-card--arch .boutique-body {
+  padding: 1.1rem 0.4rem 0.2rem;
+}
+
+.boutique-card--arch .boutique-preview-tags {
+  justify-content: center;
+}
+
+/* 4: Dark Espresso Heritage Card (Graduation) */
+.boutique-card--espresso {
+  grid-template-columns: 1fr;
+  grid-template-rows: 195px 1fr;
+  background: linear-gradient(180deg, #35272b 0%, #24191c 100%);
+  border-color: #7c6246;
+}
+
+.boutique-card--espresso .boutique-media {
+  min-height: 195px;
+}
+
+.boutique-card--espresso .boutique-media img {
+  min-height: 195px;
+}
+
+.boutique-card--espresso .boutique-title { color: #faf6f0; }
+.boutique-card--espresso .boutique-kicker { color: #d6b684; }
+.boutique-card--espresso .boutique-description { color: rgba(250, 246, 240, 0.78); }
+.boutique-card--espresso .boutique-sparkle {
+  background: rgba(182, 154, 112, 0.2);
+  color: #e4c796;
+}
+.boutique-card--espresso .boutique-item-chip {
+  background: rgba(250, 246, 240, 0.1);
+  color: #ede2d8;
+}
+.boutique-card--espresso .boutique-explore-btn {
+  color: #e4c796;
+  border-top-color: rgba(250, 246, 240, 0.14);
+}
+
+/* 5: Soft Peony Blush Card (Mother's Day) */
+.boutique-card--peony {
+  grid-template-columns: 1fr;
+  grid-template-rows: 195px 1fr;
+  background: linear-gradient(180deg, #fff9f7 0%, #f6e7e4 100%);
+  border-color: #e2c0bb;
+}
+
+.boutique-card--peony .boutique-media {
+  min-height: 195px;
+  border-bottom: 3px solid #e2c0bb;
+}
+
+.boutique-card--peony .boutique-media img {
+  min-height: 195px;
+}
+
+/* 7: Classic Tailored Horizontal Card (Father's Day) */
+.boutique-card--tailored {
+  grid-template-columns: 0.92fr 1.08fr;
+  background: linear-gradient(135deg, #fbf7f2 0%, #ede3d8 100%);
+  border-color: #cbbba9;
+}
+
+/* 8: Panoramic Botanical Showcase Banner (Housewarming) */
+.boutique-card--botanical {
+  grid-template-columns: 1.05fr 0.95fr;
+  background: linear-gradient(125deg, #f8faf5 0%, #e9efe5 55%, #f5efe6 100%);
+  border-color: #b7c8b2;
+  min-height: 310px;
+}
+
+.boutique-card--botanical .boutique-media {
+  order: 2;
+  min-height: 310px;
+}
+
+.boutique-card--botanical .boutique-body {
+  padding: 2.2rem;
+}
+
+.boutique-card--botanical .boutique-kicker {
+  color: #4e6b57;
+}
+
+.boutique-card--botanical .boutique-sparkle {
+  background: rgba(78, 107, 87, 0.14);
+  color: #4e6b57;
+}
+
+/* Individual Occasion Hero Layout Variants */
+.occasion-layout-reversed .occasion-banner-media {
+  order: -1;
+  border-radius: 180px 180px 20px 20px;
+}
+
+.occasion-layout-spotlight {
+  grid-template-columns: 1.15fr 0.85fr;
+  background: linear-gradient(120deg, #3c1e27 0%, #5c2b3a 60%, #31161e 100%) !important;
+  border-color: #b69a70 !important;
+  color: #fffaf4;
+}
+
+.occasion-layout-spotlight .occasion-banner-backdrop {
+  opacity: 0.24;
+}
+
+.occasion-layout-spotlight .occasion-banner-title {
+  color: #fffaf4;
+}
+
+.occasion-layout-spotlight .occasion-banner-tagline {
+  color: #e6c68e;
+}
+
+.occasion-layout-spotlight .occasion-banner-text {
+  color: rgba(255, 250, 244, 0.86);
+}
+
+.occasion-layout-spotlight .occasion-tip-box {
+  background: rgba(255, 250, 244, 0.12);
+  color: #f7ece4;
+  border-left-color: #e6c68e;
+}
+
+.occasion-layout-spotlight .occasion-tip-box strong {
+  color: #f3d7a5;
+}
+
+.occasion-layout-spotlight .btn-outline {
+  color: #fffaf4;
+  border-color: rgba(255, 250, 244, 0.55);
+}
+
+@media (max-width: 1024px) {
+  .boutiques-mosaic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .boutique-span-12,
+  .boutique-span-7,
+  .boutique-span-6,
+  .boutique-span-5,
+  .boutique-span-4 {
+    grid-column: span 1;
+  }
+
+  .boutique-card--botanical {
+    grid-column: span 2;
+  }
+
+  .boutique-card--tailored,
+  .boutique-card--botanical {
+    grid-template-columns: 1fr;
+  }
+
+  .boutique-card--botanical .boutique-media {
+    order: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .boutiques-mosaic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .boutique-card--botanical {
+    grid-column: span 1;
+  }
+
+  .boutique-card--cinema,
+  .boutique-card--crimson,
+  .boutique-card--cinema .boutique-body,
+  .boutique-card--crimson .boutique-body {
+    min-height: 360px;
+    padding: 1.4rem;
+  }
+
+  .occasion-layout-reversed .occasion-banner-media {
+    order: 0;
+    border-radius: 16px;
+  }
+}
+
+
+/* GIFTORY occasion directory — refined editorial collection cards */
+.occasion-directory-section {
+  position: relative;
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+  background:
+    radial-gradient(circle at 8% 12%, rgba(196,154,99,.13), transparent 27%),
+    radial-gradient(circle at 92% 78%, rgba(123,63,75,.09), transparent 30%),
+    linear-gradient(135deg, #fbf7f0 0%, #f2e8dc 52%, #faf5ed 100%);
+}
+.occasion-section-heading { max-width: 780px; margin: 0 auto 2.4rem; }
+.occasion-section-heading .section-title { color: #542b36; font-size: clamp(2rem, 3.2vw, 3rem); }
+.occasion-section-heading .section-subtitle { max-width: 620px; margin-inline: auto; color: #786866; line-height: 1.8; }
+.boutiques-grid.boutiques-mosaic-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 1.7vw, 1.45rem);
+  align-items: stretch;
+}
+.boutiques-grid.boutiques-mosaic-grid .boutique-card,
+.boutiques-grid.boutiques-mosaic-grid .boutique-span-12,
+.boutiques-grid.boutiques-mosaic-grid .boutique-span-7,
+.boutiques-grid.boutiques-mosaic-grid .boutique-span-6,
+.boutiques-grid.boutiques-mosaic-grid .boutique-span-5,
+.boutiques-grid.boutiques-mosaic-grid .boutique-span-4 {
+  grid-column: auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  border: 1px solid rgba(196,154,99,.34);
+  border-radius: 20px;
+  background: rgba(255,253,249,.96);
+  box-shadow: 0 9px 26px rgba(75,45,43,.07);
+}
+.boutiques-grid.boutiques-mosaic-grid .boutique-media,
+.boutiques-grid.boutiques-mosaic-grid .boutique-media img {
+  width: 100%; height: 215px; min-height: 215px;
+}
+.boutiques-grid.boutiques-mosaic-grid .boutique-body {
+  flex: 1; padding: 1.25rem; gap: .85rem;
+}
+.boutiques-grid.boutiques-mosaic-grid .boutique-title { font-size: 1.35rem; }
+.boutiques-grid.boutiques-mosaic-grid .boutique-description { line-height: 1.65; }
+.boutiques-grid.boutiques-mosaic-grid .boutique-preview-tags { display:flex; flex-wrap:wrap; gap:.4rem; }
+.boutiques-grid.boutiques-mosaic-grid .boutique-item-chip { font-size:.66rem; }
+.boutiques-grid.boutiques-mosaic-grid .boutique-explore-btn { margin-top:auto; }
+.boutiques-grid.boutiques-mosaic-grid .boutique-card:hover { transform: translateY(-7px); box-shadow:0 18px 36px rgba(75,45,43,.14); }
+@media (max-width: 1100px) {
+  .boutiques-grid.boutiques-mosaic-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 620px) {
+  .boutiques-grid.boutiques-mosaic-grid { grid-template-columns: 1fr; }
+  .boutiques-grid.boutiques-mosaic-grid .boutique-media,
+  .boutiques-grid.boutiques-mosaic-grid .boutique-media img { height:230px; min-height:230px; }
+}

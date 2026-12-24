@@ -1,0 +1,482 @@
+
+/* =====================================================
+   GIFTORY — Premium Editorial Product Cards
+   Rosewood • Ivory • Champagne Gold
+   ===================================================== */
+
+.product-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  overflow: hidden;
+
+  background: #fffdfa;
+  border: 1px solid #e5d8ca;
+  border-radius: 15px;
+
+  box-shadow: 0 3px 14px rgba(77, 48, 43, 0.045);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  border-color: #c9a77c;
+  box-shadow: 0 14px 32px rgba(77, 48, 43, 0.12);
+}
+
+/* ================= IMAGE AREA ================= */
+
+.product-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.55 / 1;
+  overflow: hidden;
+  background: #eee5dc;
+}
+
+.product-card-media > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.product-card-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+  transition:
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.5s ease;
+}
+
+.product-card:hover .product-card-img {
+  transform: scale(1.075);
+  filter: saturate(1.05);
+}
+
+/* Soft image overlay */
+.product-card-media::after {
+  content: "";
+  position: absolute;
+  inset: 55% 0 0;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(48, 29, 28, 0.09)
+  );
+  pointer-events: none;
+}
+
+/* ================= PRODUCT BADGE ================= */
+
+.product-card-badges {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+}
+
+.product-card-badges > * {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= WISHLIST ================= */
+
+.product-card-wishlist {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 37px;
+  height: 37px;
+  padding: 0;
+
+  border-radius: 50%;
+  border: 1px solid rgba(119, 79, 77, 0.18);
+  background: rgba(255, 253, 250, 0.95);
+
+  color: #704650;
+  cursor: pointer;
+
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.09);
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.product-card-wishlist:hover {
+  background: #75434f;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.product-card-wishlist.active {
+  background: #75434f;
+  border-color: #75434f;
+  color: #fff;
+}
+
+.product-card-quickview-pill {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  z-index: 4;
+  transform: translate(-50%, 10px);
+  opacity: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(117, 67, 79, 0.22);
+  background: rgba(255, 253, 250, 0.96);
+  color: #573840;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(48, 29, 28, 0.16);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.product-card:hover .product-card-quickview-pill,
+.product-card:focus-within .product-card-quickview-pill {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.product-card-quickview-pill:hover {
+  background: #75434f;
+  color: #fffaf5;
+}
+
+/* ================= CARD CONTENT ================= */
+
+.product-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+
+  padding: 15px 16px 14px;
+  gap: 9px;
+}
+
+/* Category and rating */
+.product-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+
+  font-size: 10px;
+  color: #81716e;
+}
+
+.product-card-category {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  color: #a77f4e;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+}
+
+.product-card-rating {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 4px;
+
+  color: #54383d;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Product title */
+.product-card-title {
+  margin: 0;
+
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #493238;
+}
+
+.product-card-title a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.product-card-title a:hover {
+  color: #9b6870;
+}
+
+/* Product description */
+.product-card-subtitle {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  
+  min-height: 36px;
+  margin: 0;
+
+  color: #786966;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+/* ================= PRICE ================= */
+
+.product-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-top: auto;
+  padding-top: 12px;
+
+  border-top: 1px solid #eadfd5;
+}
+
+.product-card-price-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.product-card-price {
+  color: #573840;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.product-card-original-price {
+  color: #aa9b94;
+  font-size: 10px;
+  text-decoration: line-through;
+}
+
+.product-card-discount-pill {
+  padding: 4px 7px;
+  border-radius: 20px;
+
+  background: #f3e9e6;
+  color: #854b55;
+
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+/* ================= ACTION BUTTONS ================= */
+
+.product-card-actions-group {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+}
+
+.product-card-actions-group button {
+  min-height: 36px;
+  font-size: 11px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.product-card-actions-group button:hover {
+  transform: translateY(-2px);
+}
+
+.product-card-actions-group a {
+  text-decoration: none;
+}
+
+/* ================= QUICK VIEW MODAL ================= */
+
+.quickview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.quickview-image-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e5d8ca;
+  background: #f5ede6;
+  aspect-ratio: 4 / 3;
+}
+
+.quickview-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.quickview-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.quickview-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.quickview-pricing {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.quickview-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #573840;
+}
+
+.quickview-desc {
+  margin: 0;
+  color: #6b5a57;
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.quickview-highlights {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.quickview-highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  color: #493238;
+}
+
+.quickview-highlights svg {
+  color: #75434f;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.quickview-footer-actions {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 680px) {
+  .quickview-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+  .product-card-body {
+    padding: 13px;
+  }
+
+  .product-card-title {
+    font-size: 16px;
+  }
+
+  .product-card-footer {
+    align-items: flex-start;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+  .product-card {
+    border-radius: 12px;
+  }
+
+  .product-card-media {
+    aspect-ratio: 1.25 / 1;
+  }
+
+  .product-card-body {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .product-card-title {
+    font-size: 15px;
+  }
+
+  .product-card-footer {
+    gap: 9px;
+  }
+
+  .product-card-actions-group {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card,
+  .product-card-img,
+  .product-card-wishlist,
+  .product-card-title a {
+    transition: none !important;
+  }
+
+  .product-card:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,180 @@
+
+/* =========================================
+   GIFTORY — Compact Luxury Footer
+   ========================================= */
+
+.site-footer {
+  position: relative;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(182, 154, 112, 0.18), transparent 36%),
+    radial-gradient(circle at 88% 80%, rgba(139, 47, 69, 0.12), transparent 38%),
+    linear-gradient(135deg, #f3e6df 0%, #ebdad0 50%, #e7dae1 100%);
+  color: #563b40;
+  padding: 44px 0 0;
+  border-top: 2px solid rgba(182, 154, 112, 0.45);
+}
+
+.site-footer .container {
+  width: min(1200px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+/* Footer columns */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1fr;
+  gap: 38px;
+  padding-bottom: 30px;
+}
+
+/* Brand */
+.footer-wordmark {
+  display: inline-block;
+  color: #713b48;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-decoration: none;
+}
+
+.footer-wordmark span {
+  color: #b58b57;
+}
+
+.footer-tagline {
+  margin: 7px 0 9px;
+  color: #713b48;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.footer-description {
+  max-width: 260px;
+  margin: 0;
+  color: #806d6b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Column headings */
+.footer-heading {
+  margin: 5px 0 15px;
+  color: #713b48;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+/* Links */
+.footer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footer-link,
+.footer-hours {
+  color: #756269;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #a47a45;
+  transform: translateX(3px);
+}
+
+.footer-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.footer-hours {
+  display: inline-block;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-top: 1px solid rgba(104, 70, 66, 0.2);
+  color: #887875;
+  font-size: 10px;
+}
+
+.footer-demo-note {
+  color: #a18461;
+}
+
+.footer-back-to-shop {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #713b48;
+  font-size: 10px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-back-to-shop:hover {
+  color: #b58b57;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .site-footer {
+    padding-top: 30px;
+  }
+
+  .site-footer .container {
+    width: calc(100% - 36px);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 18px;
+    padding-bottom: 24px;
+  }
+
+  .footer-wordmark {
+    font-size: 23px;
+  }
+
+  .footer-description {
+    max-width: 220px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+    padding: 13px 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
